@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Caveat:wght@700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-handwriting: "Caveat", cursive;
+
+  --color-cool-white: #FBFCFF;
+  --color-indigo: #4338CA;
+  --color-indigo-dark: #1E1B4B;
+  --color-indigo-light: #6366F1;
+  --color-lavender: #E0E7FF;
+  --color-lavender-light: #F0F4FF;
+  --color-teal: #2DD4BF;
+  --color-teal-dark: #0D9488;
+  --color-charcoal: #1E293B;
+  --color-charcoal-dark: #0F172A;
+  --color-border-gray: #E2E8F0;
+
+  /* Maintain layout mappings to automatically transition the site to the Creative Workshop palette */
+  --color-cream: #FBFCFF;
+  --color-sand: #E0E7FF;
+  --color-olive: #4338CA;
+  --color-olive-dark: #1E1B4B;
+  --color-terracotta: #0D9488; /* Teal Dark is easier on the eyes for text/buttons, we use #2DD4BF for highlights */
+  --color-terracotta-dark: #0F766E;
+  --color-taupe: #475569;
+  --color-taupe-light: #94A3B8;
+  --color-warm-gray: #F1F5F9;
+  --color-border-gray: #E2E8F0;
+  --color-charcoal: #1E293B;
+  --color-charcoal-dark: #090D16;
+}
+
+html {
+  background-color: #FBFCFF;
+  scroll-behavior: smooth;
+}
+
+/* Custom fine-tunings */
+::selection {
+  background-color: #4338CA;
+  color: white;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Teachers Together English",
+  "description": "Premium landing page for Teachers Together English, connecting ESL tutors with The Tutor Resource.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
